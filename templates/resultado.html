@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resultado</title>
+</head>
+<body>
+
+<h2>Resultado</h2>
+
+{% if promedio %}
+    <p>Promedio: {{ promedio }}</p>
+    <p>Estado: {{ estado }}</p>
+{% endif %}
+
+{% if nombre %}
+    <p>Nombre con más letras: {{ nombre }}</p>
+    <p>Cantidad de caracteres: {{ largo }}</p>
+{% endif %}
+
+<br>
+<a href="/">Volver al menú</a>
+
+</body>
+</html>

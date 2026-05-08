@@ -2,6 +2,7 @@
 <html>
 <head>
     <title>Resultado</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/estilos.css') }}">
 </head>
 <body>
 
@@ -13,7 +14,7 @@
 {% endif %}
 
 {% if nombre %}
-    <p>Nombre con más letras: {{ nombre }}</p>
+    <p>Texto ingresado: {{ nombre }}</p>
     <p>Cantidad de caracteres: {{ largo }}</p>
 {% endif %}
 
